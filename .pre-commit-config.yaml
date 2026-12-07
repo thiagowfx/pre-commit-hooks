@@ -38,7 +38,7 @@ repos:
       - id: end-of-file-fixer
       - id: trailing-whitespace
   - repo: https://github.com/google/keep-sorted
-    rev: b225c42a9a8f480d760cf967d1e3a839060b242c  # frozen: v0.10.0
+    rev: d1b8264a6fc98800ba7848a806f4e95b349465fe  # frozen: v0.11.1
     hooks:
       - id: keep-sorted
   - repo: https://github.com/shellcheck-py/shellcheck-py
